@@ -20,7 +20,7 @@
     "type": "git"
   },
   "dependencies": {
-    "flat": "^4.0.0",
+    "flat": "^4.1.1",
     "lodash": "^4.17.21",
     "omit-empty": "^0.4.1"
   },
